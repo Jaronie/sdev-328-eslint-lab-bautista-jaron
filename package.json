@@ -5,5 +5,8 @@
   "homepage": "",
   "dependencies": {
     "eslint": "^9.39.2"
+  },
+  "scripts":{
+    "lint": "eslint ."
   }
 }
